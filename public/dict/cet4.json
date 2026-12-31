@@ -1,0 +1,130 @@
+{
+  "_comment": "种子词库：当前仅含 2 个示例单元，用于演示多词库切换与去重导入。后续追加完整四级词表时，按同一 Schema 向 units 数组追加单元即可：{ \"id\": \"cet4-u3\", \"name\": \"Unit 3 · 单元名\", \"words\": [{ \"word\": \"...\", \"phonetic\": \"/.../\", \"meaning\": \"...\", \"example\": \"...\", \"example_trans\": \"...\" }] }。详见 public/dict/README.md。",
+  "bookTitle": "大学英语四级核心词汇",
+  "units": [
+    {
+      "id": "cet4-u1",
+      "name": "Unit 1 · 校园与学习",
+      "words": [
+        {
+          "word": "campus",
+          "phonetic": "/ˈkæmpəs/",
+          "meaning": "n. （大学）校园",
+          "example": "The new library is in the center of the campus.",
+          "example_trans": "新图书馆位于校园中心。"
+        },
+        {
+          "word": "schedule",
+          "phonetic": "/ˈskedʒuːl/",
+          "meaning": "n. 时间表；v. 安排",
+          "example": "My class schedule is quite busy this semester.",
+          "example_trans": "这学期我的课程安排很满。"
+        },
+        {
+          "word": "assignment",
+          "phonetic": "/əˈsaɪnmənt/",
+          "meaning": "n. 作业；任务",
+          "example": "The assignment is due next Monday.",
+          "example_trans": "这项作业下周一截止。"
+        },
+        {
+          "word": "lecture",
+          "phonetic": "/ˈlektʃər/",
+          "meaning": "n. 讲座；课",
+          "example": "The professor gave an interesting lecture on history.",
+          "example_trans": "教授做了一场有趣的历史讲座。"
+        },
+        {
+          "word": "dormitory",
+          "phonetic": "/ˈdɔːrmətɔːri/",
+          "meaning": "n. 宿舍",
+          "example": "Students often study together in the dormitory.",
+          "example_trans": "学生们常在宿舍一起学习。"
+        },
+        {
+          "word": "scholarship",
+          "phonetic": "/ˈskɑːlərʃɪp/",
+          "meaning": "n. 奖学金；学问",
+          "example": "She won a scholarship to study abroad.",
+          "example_trans": "她获得了出国留学的奖学金。"
+        },
+        {
+          "word": "graduate",
+          "phonetic": "/ˈɡrædʒueɪt/",
+          "meaning": "v. 毕业；n. 毕业生",
+          "example": "He will graduate from college next summer.",
+          "example_trans": "他明年夏天将大学毕业。"
+        },
+        {
+          "word": "efficient",
+          "phonetic": "/ɪˈfɪʃnt/",
+          "meaning": "adj. 高效的；效率高的",
+          "example": "An efficient way to memorize words is to review them regularly.",
+          "example_trans": "记单词的高效方法是定期复习。"
+        }
+      ]
+    },
+    {
+      "id": "cet4-u2",
+      "name": "Unit 2 · 社会与科技",
+      "words": [
+        {
+          "word": "environment",
+          "phonetic": "/ɪnˈvaɪrənmənt/",
+          "meaning": "n. 环境；周围状况",
+          "example": "We should do more to protect the environment.",
+          "example_trans": "我们应该做更多来保护环境。"
+        },
+        {
+          "word": "technology",
+          "phonetic": "/tekˈnɑːlədʒi/",
+          "meaning": "n. 技术；科技",
+          "example": "Modern technology has changed the way we communicate.",
+          "example_trans": "现代科技改变了我们的沟通方式。"
+        },
+        {
+          "word": "pollution",
+          "phonetic": "/pəˈluːʃn/",
+          "meaning": "n. 污染；污染物",
+          "example": "Air pollution is a serious problem in many cities.",
+          "example_trans": "空气污染在许多城市是一个严重问题。"
+        },
+        {
+          "word": "economy",
+          "phonetic": "/ɪˈkɑːnəmi/",
+          "meaning": "n. 经济；节约",
+          "example": "The local economy depends heavily on tourism.",
+          "example_trans": "当地经济严重依赖旅游业。"
+        },
+        {
+          "word": "opportunity",
+          "phonetic": "/ˌɑːpərˈtuːnəti/",
+          "meaning": "n. 机会；时机",
+          "example": "Studying abroad is a great opportunity to broaden your horizons.",
+          "example_trans": "出国留学是开阔眼界的好机会。"
+        },
+        {
+          "word": "volunteer",
+          "phonetic": "/ˌvɑːlənˈtɪr/",
+          "meaning": "n. 志愿者；v. 自愿做",
+          "example": "Many students volunteer to help at the community center.",
+          "example_trans": "许多学生自愿到社区中心帮忙。"
+        },
+        {
+          "word": "communicate",
+          "phonetic": "/kəˈmjuːnɪkeɪt/",
+          "meaning": "v. 交流；沟通；传达",
+          "example": "Good friends communicate honestly with each other.",
+          "example_trans": "好朋友之间坦诚沟通。"
+        },
+        {
+          "word": "challenge",
+          "phonetic": "/ˈtʃælɪndʒ/",
+          "meaning": "n. 挑战；v. 向……挑战",
+          "example": "Climate change is one of the biggest challenges we face.",
+          "example_trans": "气候变化是我们面临的最大挑战之一。"
+        }
+      ]
+    }
+  ]
+}

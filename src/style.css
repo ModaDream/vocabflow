@@ -1,0 +1,161 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui,
+    -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+
+  /* 护眼米白底 / 柔和墨色文字，暗黑模式在 .dark 下覆盖同名变量 */
+  --color-bg: #f5f4ef;
+  --color-surface: #ffffff;
+  --color-surface-2: #edece5;
+  --color-ink: #1f2329;
+  --color-muted: #6e757f;
+  --color-line: #e3e1d8;
+
+  --color-accent: #3b62d9;
+  --color-accent-soft: #e5ebfa;
+  --color-on-accent: #ffffff;
+
+  --color-good: #1d8f63;
+  --color-good-soft: #e0f3ea;
+  --color-warn: #b87412;
+  --color-warn-soft: #f9efd9;
+  --color-bad: #cc4455;
+  --color-bad-soft: #fae5e8;
+}
+
+.dark {
+  --color-bg: #121417;
+  --color-surface: #1a1d22;
+  --color-surface-2: #24282f;
+  --color-ink: #e7e9ec;
+  --color-muted: #8d95a2;
+  --color-line: #2b3038;
+
+  --color-accent: #8098ff;
+  --color-accent-soft: #1d2640;
+  --color-on-accent: #0d1224;
+
+  --color-good: #3fcf8e;
+  --color-good-soft: #143127;
+  --color-warn: #e3a83f;
+  --color-warn-soft: #33290f;
+  --color-bad: #f07b88;
+  --color-bad-soft: #3a1c21;
+  color-scheme: dark;
+}
+
+:root {
+  color-scheme: light;
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-bg text-ink antialiased;
+    font-family: var(--font-sans);
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  ::selection {
+    background: var(--color-accent-soft);
+    color: var(--color-ink);
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-xl px-4 py-2 text-sm font-medium whitespace-nowrap transition-all select-none cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed disabled:pointer-events-none;
+  }
+  .btn-primary {
+    @apply bg-accent text-on-accent shadow-sm hover:brightness-105 active:scale-[0.98];
+  }
+  .btn-soft {
+    @apply bg-surface-2 text-ink hover:bg-line;
+  }
+  .btn-ghost {
+    @apply text-muted hover:bg-surface-2 hover:text-ink;
+  }
+  .btn-danger {
+    @apply bg-bad text-white shadow-sm hover:brightness-105 active:scale-[0.98];
+  }
+  .icon-btn {
+    @apply inline-flex size-9 shrink-0 items-center justify-center rounded-lg text-muted transition-colors cursor-pointer hover:bg-surface-2 hover:text-ink disabled:opacity-40;
+  }
+  .field {
+    @apply w-full rounded-xl border border-line bg-bg px-3.5 py-2.5 text-sm text-ink outline-none transition-colors placeholder:text-muted/60 focus:border-accent focus:ring-2 focus:ring-accent/20;
+  }
+  .stat-tile {
+    @apply rounded-2xl border border-line/70 bg-surface-2/50 px-4 py-3;
+  }
+  .stat-num {
+    @apply text-2xl font-semibold tracking-tight tabular-nums;
+  }
+  .stat-label {
+    @apply mt-0.5 text-xs text-muted;
+  }
+  .kbd {
+    @apply inline-flex h-5 min-w-5 items-center justify-center rounded-md border border-line bg-surface-2 px-1.5 text-[11px] font-medium text-muted;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full bg-surface-2 px-2.5 py-0.5 text-xs font-medium text-muted;
+  }
+  .chip-accent {
+    @apply bg-accent-soft text-accent;
+  }
+  .chip-warn {
+    @apply bg-warn-soft text-warn;
+  }
+  .chip-good {
+    @apply bg-good-soft text-good;
+  }
+  .chip-bad {
+    @apply bg-bad-soft text-bad;
+  }
+  .grade-btn {
+    @apply flex cursor-pointer flex-col items-center justify-center gap-1 rounded-xl border px-3 py-3 text-sm font-medium transition-all select-none active:scale-[0.98] sm:flex-row sm:gap-2;
+  }
+  .grade-again {
+    @apply border-bad/25 bg-bad-soft text-bad hover:border-bad/60;
+  }
+  .grade-hard {
+    @apply border-warn/25 bg-warn-soft text-warn hover:border-warn/60;
+  }
+  .grade-good {
+    @apply border-good/25 bg-good-soft text-good hover:border-good/60;
+  }
+  .choice-btn {
+    @apply flex w-full items-center gap-3 rounded-xl border border-line bg-bg px-4 py-3 text-left text-[15px] transition-all cursor-pointer disabled:cursor-default;
+  }
+}
+
+.toast-enter-active,
+.toast-leave-active {
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.toast-enter-from,
+.toast-leave-to {
+  opacity: 0;
+  transform: translate(-50%, 8px);
+}
+
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+  transform: translateY(4px);
+}

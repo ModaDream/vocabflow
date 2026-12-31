@@ -1,0 +1,365 @@
+{
+  "bookTitle": "英语（二）核心高频词汇",
+  "units": [
+    {
+      "id": "e2-u1",
+      "name": "Unit 1 · 核心动词（一）",
+      "words": [
+        {
+          "word": "abandon",
+          "phonetic": "/əˈbændən/",
+          "meaning": "v. 放弃；抛弃",
+          "example": "He had to abandon the plan because of a lack of funds.",
+          "example_trans": "由于资金不足，他不得不放弃这个计划。"
+        },
+        {
+          "word": "accomplish",
+          "phonetic": "/əˈkɑːmplɪʃ/",
+          "meaning": "v. 完成；实现",
+          "example": "She worked hard to accomplish her goal before the deadline.",
+          "example_trans": "她努力工作，在截止日期前实现了目标。"
+        },
+        {
+          "word": "acquire",
+          "phonetic": "/əˈkwaɪər/",
+          "meaning": "v. 获得；习得",
+          "example": "Children acquire language skills at an amazing speed.",
+          "example_trans": "儿童以惊人的速度习得语言技能。"
+        },
+        {
+          "word": "adapt",
+          "phonetic": "/əˈdæpt/",
+          "meaning": "v. 适应；改编",
+          "example": "It takes time to adapt to a new environment.",
+          "example_trans": "适应新环境需要时间。"
+        },
+        {
+          "word": "advocate",
+          "phonetic": "/ˈædvəkeɪt/",
+          "meaning": "v. 提倡；拥护",
+          "example": "Many experts advocate a balanced diet and regular exercise.",
+          "example_trans": "许多专家提倡均衡饮食和规律运动。"
+        },
+        {
+          "word": "allocate",
+          "phonetic": "/ˈæləkeɪt/",
+          "meaning": "v. 分配；拨出",
+          "example": "The company decided to allocate more resources to research.",
+          "example_trans": "公司决定为研究分配更多资源。"
+        },
+        {
+          "word": "analyze",
+          "phonetic": "/ˈænəlaɪz/",
+          "meaning": "v. 分析",
+          "example": "We need to analyze the data carefully before drawing a conclusion.",
+          "example_trans": "在得出结论之前，我们需要仔细分析数据。"
+        },
+        {
+          "word": "anticipate",
+          "phonetic": "/ænˈtɪsɪpeɪt/",
+          "meaning": "v. 预期；预料",
+          "example": "We anticipate that demand will rise sharply next year.",
+          "example_trans": "我们预计明年需求将大幅增长。"
+        },
+        {
+          "word": "appreciate",
+          "phonetic": "/əˈpriːʃieɪt/",
+          "meaning": "v. 欣赏；感激；理解",
+          "example": "I really appreciate your help with the project.",
+          "example_trans": "我非常感激你在项目中的帮助。"
+        },
+        {
+          "word": "assess",
+          "phonetic": "/əˈses/",
+          "meaning": "v. 评估；评价",
+          "example": "Teachers assess students' progress through regular tests.",
+          "example_trans": "教师通过定期测试评估学生的进步。"
+        },
+        {
+          "word": "assume",
+          "phonetic": "/əˈsuːm/",
+          "meaning": "v. 假定；承担",
+          "example": "Do not assume that everyone agrees with you.",
+          "example_trans": "不要假定每个人都同意你的看法。"
+        },
+        {
+          "word": "attribute",
+          "phonetic": "/əˈtrɪbjuːt/",
+          "meaning": "v. 把……归因于",
+          "example": "She attributes her success to hard work and good luck.",
+          "example_trans": "她把成功归因于努力和好运。"
+        }
+      ]
+    },
+    {
+      "id": "e2-u2",
+      "name": "Unit 2 · 核心动词（二）",
+      "words": [
+        {
+          "word": "boost",
+          "phonetic": "/buːst/",
+          "meaning": "v. 促进；提高",
+          "example": "The new policy is expected to boost consumer confidence.",
+          "example_trans": "新政策有望提振消费者信心。"
+        },
+        {
+          "word": "compensate",
+          "phonetic": "/ˈkɑːmpenseɪt/",
+          "meaning": "v. 补偿；弥补",
+          "example": "Nothing can compensate for the loss of time.",
+          "example_trans": "没有什么能弥补时间的损失。"
+        },
+        {
+          "word": "comprise",
+          "phonetic": "/kəmˈpraɪz/",
+          "meaning": "v. 由……组成；构成",
+          "example": "The committee comprises experts from various fields.",
+          "example_trans": "该委员会由来自不同领域的专家组成。"
+        },
+        {
+          "word": "concentrate",
+          "phonetic": "/ˈkɑːnsntreɪt/",
+          "meaning": "v. 集中（注意力）；专心",
+          "example": "Please turn off the TV so I can concentrate on my work.",
+          "example_trans": "请关掉电视，好让我专心工作。"
+        },
+        {
+          "word": "contribute",
+          "phonetic": "/kənˈtrɪbjuːt/",
+          "meaning": "v. 贡献；促成；有助于",
+          "example": "Regular exercise contributes to good health.",
+          "example_trans": "规律运动有助于身体健康。"
+        },
+        {
+          "word": "decline",
+          "phonetic": "/dɪˈklaɪn/",
+          "meaning": "v. 下降；拒绝",
+          "example": "Sales declined sharply in the second quarter.",
+          "example_trans": "第二季度销售额大幅下降。"
+        },
+        {
+          "word": "demonstrate",
+          "phonetic": "/ˈdemənstreɪt/",
+          "meaning": "v. 证明；演示",
+          "example": "The study demonstrates a clear link between sleep and memory.",
+          "example_trans": "这项研究证明了睡眠与记忆之间存在明显联系。"
+        },
+        {
+          "word": "distinguish",
+          "phonetic": "/dɪˈstɪŋɡwɪʃ/",
+          "meaning": "v. 区分；辨别",
+          "example": "It is important to distinguish fact from opinion.",
+          "example_trans": "区分事实与观点很重要。"
+        },
+        {
+          "word": "eliminate",
+          "phonetic": "/ɪˈlɪmɪneɪt/",
+          "meaning": "v. 消除；淘汰",
+          "example": "The new system helps eliminate unnecessary paperwork.",
+          "example_trans": "新系统有助于消除不必要的文书工作。"
+        },
+        {
+          "word": "emphasize",
+          "phonetic": "/ˈemfəsaɪz/",
+          "meaning": "v. 强调；着重",
+          "example": "The report emphasizes the importance of early education.",
+          "example_trans": "报告强调了早期教育的重要性。"
+        },
+        {
+          "word": "enhance",
+          "phonetic": "/ɪnˈhæns/",
+          "meaning": "v. 提高；增强",
+          "example": "Good lighting can enhance the atmosphere of a room.",
+          "example_trans": "良好的照明可以提升房间的氛围。"
+        },
+        {
+          "word": "evaluate",
+          "phonetic": "/ɪˈvæljueɪt/",
+          "meaning": "v. 评价；评估",
+          "example": "We should evaluate the results objectively.",
+          "example_trans": "我们应该客观地评估结果。"
+        }
+      ]
+    },
+    {
+      "id": "e2-u3",
+      "name": "Unit 3 · 高频名词",
+      "words": [
+        {
+          "word": "approach",
+          "phonetic": "/əˈproʊtʃ/",
+          "meaning": "n. 方法；途径",
+          "example": "We need a new approach to solving this problem.",
+          "example_trans": "我们需要一种新方法来解决这个问题。"
+        },
+        {
+          "word": "benefit",
+          "phonetic": "/ˈbenɪfɪt/",
+          "meaning": "n. 好处；利益",
+          "example": "One benefit of cycling is that it keeps you fit.",
+          "example_trans": "骑自行车的一个好处是能让你保持健康。"
+        },
+        {
+          "word": "capacity",
+          "phonetic": "/kəˈpæsəti/",
+          "meaning": "n. 容量；能力",
+          "example": "The stadium has a seating capacity of 60,000.",
+          "example_trans": "这座体育场可容纳六万名观众。"
+        },
+        {
+          "word": "circumstance",
+          "phonetic": "/ˈsɜːrkəmstæns/",
+          "meaning": "n. 情况；环境",
+          "example": "Under no circumstances should you give up.",
+          "example_trans": "在任何情况下你都不应该放弃。"
+        },
+        {
+          "word": "consequence",
+          "phonetic": "/ˈkɑːnsəkwens/",
+          "meaning": "n. 结果；后果",
+          "example": "Every decision has its consequences.",
+          "example_trans": "每个决定都有其后果。"
+        },
+        {
+          "word": "constraint",
+          "phonetic": "/kənˈstreɪnt/",
+          "meaning": "n. 限制；约束",
+          "example": "Time constraints forced us to simplify the design.",
+          "example_trans": "时间限制迫使我们简化设计。"
+        },
+        {
+          "word": "contribution",
+          "phonetic": "/ˌkɑːntrɪˈbjuːʃn/",
+          "meaning": "n. 贡献；捐款",
+          "example": "The scientist made a great contribution to modern medicine.",
+          "example_trans": "这位科学家对现代医学做出了巨大贡献。"
+        },
+        {
+          "word": "demand",
+          "phonetic": "/dɪˈmænd/",
+          "meaning": "n. 需求；要求",
+          "example": "There is a growing demand for renewable energy.",
+          "example_trans": "对可再生能源的需求日益增长。"
+        },
+        {
+          "word": "efficiency",
+          "phonetic": "/ɪˈfɪʃnsi/",
+          "meaning": "n. 效率；功效",
+          "example": "The new software greatly improved our work efficiency.",
+          "example_trans": "新软件大大提高了我们的工作效率。"
+        },
+        {
+          "word": "emphasis",
+          "phonetic": "/ˈemfəsɪs/",
+          "meaning": "n. 强调；重点",
+          "example": "The school puts great emphasis on students' creativity.",
+          "example_trans": "这所学校非常重视学生的创造力。"
+        },
+        {
+          "word": "impact",
+          "phonetic": "/ˈɪmpækt/",
+          "meaning": "n. 影响；冲击",
+          "example": "Technology has a profound impact on our daily lives.",
+          "example_trans": "科技对我们的日常生活有着深远的影响。"
+        },
+        {
+          "word": "resource",
+          "phonetic": "/ˈriːsɔːrs/",
+          "meaning": "n. 资源；资料",
+          "example": "Water is a precious natural resource.",
+          "example_trans": "水是宝贵的自然资源。"
+        }
+      ]
+    },
+    {
+      "id": "e2-u4",
+      "name": "Unit 4 · 高频形容词与副词",
+      "words": [
+        {
+          "word": "adequate",
+          "phonetic": "/ˈædɪkwət/",
+          "meaning": "adj. 足够的；适当的",
+          "example": "Make sure you get adequate sleep before the exam.",
+          "example_trans": "考试前一定要保证充足的睡眠。"
+        },
+        {
+          "word": "apparent",
+          "phonetic": "/əˈpærənt/",
+          "meaning": "adj. 明显的；表面上的",
+          "example": "It soon became apparent that the plan would not work.",
+          "example_trans": "很快就明显看出这个计划行不通。"
+        },
+        {
+          "word": "essential",
+          "phonetic": "/ɪˈsenʃl/",
+          "meaning": "adj. 必不可少的；本质的",
+          "example": "Trust is essential to any successful partnership.",
+          "example_trans": "信任对任何成功的合作关系都至关重要。"
+        },
+        {
+          "word": "feasible",
+          "phonetic": "/ˈfiːzəbl/",
+          "meaning": "adj. 可行的；行得通的",
+          "example": "We need to find a feasible solution within the budget.",
+          "example_trans": "我们需要在预算内找到可行的解决方案。"
+        },
+        {
+          "word": "inevitable",
+          "phonetic": "/ɪnˈevɪtəbl/",
+          "meaning": "adj. 不可避免的；必然的",
+          "example": "Change is inevitable in a rapidly developing society.",
+          "example_trans": "在快速发展的社会中，变化是不可避免的。"
+        },
+        {
+          "word": "notable",
+          "phonetic": "/ˈnoʊtəbl/",
+          "meaning": "adj. 值得注意的；显著的",
+          "example": "There has been a notable improvement in air quality.",
+          "example_trans": "空气质量有了显著改善。"
+        },
+        {
+          "word": "potential",
+          "phonetic": "/pəˈtenʃl/",
+          "meaning": "adj. 潜在的；可能的",
+          "example": "The company is looking for potential customers overseas.",
+          "example_trans": "公司正在寻找海外潜在客户。"
+        },
+        {
+          "word": "reluctant",
+          "phonetic": "/rɪˈlʌktənt/",
+          "meaning": "adj. 不情愿的；勉强的",
+          "example": "He was reluctant to admit his mistake.",
+          "example_trans": "他不愿意承认自己的错误。"
+        },
+        {
+          "word": "significant",
+          "phonetic": "/sɪɡˈnɪfɪkənt/",
+          "meaning": "adj. 重要的；显著的",
+          "example": "The two countries signed a significant trade agreement.",
+          "example_trans": "两国签署了一项重要的贸易协定。"
+        },
+        {
+          "word": "substantial",
+          "phonetic": "/səbˈstænʃl/",
+          "meaning": "adj. 大量的；实质性的",
+          "example": "The project requires a substantial amount of funding.",
+          "example_trans": "这个项目需要大量资金。"
+        },
+        {
+          "word": "gradually",
+          "phonetic": "/ˈɡrædʒuəli/",
+          "meaning": "adv. 逐渐地；逐步地",
+          "example": "The weather gradually became warmer in March.",
+          "example_trans": "三月份天气逐渐变暖。"
+        },
+        {
+          "word": "consequently",
+          "phonetic": "/ˈkɑːnsəkwentli/",
+          "meaning": "adv. 因此；结果",
+          "example": "He missed the train; consequently, he was late for the meeting.",
+          "example_trans": "他错过了火车，因此开会迟到了。"
+        }
+      ]
+    }
+  ]
+}

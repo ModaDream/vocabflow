@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-31",
+  "dicts": [
+    {
+      "id": "english2",
+      "name": "自考英语（二）词汇",
+      "tag": "自考",
+      "file": "english2.json",
+      "description": "自考英语（二）核心高频词汇，按主题单元分组，适合作为默认词库",
+      "defaultInitUnitIndex": 0
+    },
+    {
+      "id": "cet4",
+      "name": "英语四级",
+      "tag": "CET-4",
+      "file": "cet4.json",
+      "description": "大学英语四级核心词汇（当前为种子单元，持续扩充中）",
+      "defaultInitUnitIndex": 0
+    }
+  ]
+}
