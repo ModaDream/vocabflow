@@ -30,6 +30,10 @@ export const useVocabStore = defineStore('vocab', () => {
   const ready = ref(false)
   /** 每次 loadSpace 完成后自增，供外部（如首次引导）判断空间数据是否已加载完毕 */
   const loadVersion = ref(0)
+  /** 新生成（首次或重置）的空间码，供界面弹出备份提醒 */
+  const newSpaceId = ref('')
+  /** 当前数据已加载完成的空间码，供外部判断是否可弹出首次引导 / 备份提醒 */
+  const loadedSpaceId = ref('')
 
   const activeBook = computed(() => books.value.find((b) => b.id === activeBookId.value) ?? null)
   const activeStats = computed<BookStats>(() =>
@@ -105,8 +109,9 @@ export const useVocabStore = defineStore('vocab', () => {
 
   async function init() {
     try {
-      const sid = await resolveSpaceId()
+      const { id: sid, created } = await resolveSpaceId()
       spaceId.value = sid
+      if (created) newSpaceId.value = sid
       await repo.flushPending(sid)
       await loadSpace(sid)
     } catch (e) {
@@ -148,6 +153,7 @@ export const useVocabStore = defineStore('vocab', () => {
       const b = await repo.listBooks(sid)
       if (spaceId.value !== sid) return
       books.value = b
+      loadedSpaceId.value = sid
       loadVersion.value++
       await refreshAllStats()
     } catch (e) {
@@ -390,18 +396,61 @@ export const useVocabStore = defineStore('vocab', () => {
     if (id === spaceId.value) return true
     await closeBook()
     spaceId.value = id
+    newSpaceId.value = ''
+    loadedSpaceId.value = ''
     persistSpaceId(id)
     await repo.flushPending(id)
     await loadSpace(id)
     return true
   }
 
-  /** 生成并切换到一个全新的空空间码 */
-  async function resetSpace(): Promise<string> {
+  /**
+   * 把当前空间的词本与单词（含学习进度）复制到目标空间：本机缓存与云端各写一份。
+   * 云端写入走 repo，自动携带目标空间的 x-space-id 请求头；离线时进入目标空间待同步队列。
+   */
+  async function copySpaceData(toId: string): Promise<{ books: number; words: number }> {
+    const fromId = spaceId.value
+    await persistWords()
+    // 走 repo 读取（带当前空间 x-space-id 请求头）：云端优先，离线或本地模式回退本机缓存
+    const srcBooks = await repo.listBooks(fromId)
+    const srcWords = await repo.listAllWords(fromId, { full: true })
+    const newBooks: WordBook[] = []
+    const wordsByBook = new Map<string, WordItem[]>()
+    const idMap = new Map<string, string>()
+    for (const b of srcBooks) {
+      const nid = uid()
+      idMap.set(b.id, nid)
+      wordsByBook.set(nid, [])
+      newBooks.push({ id: nid, name: b.name, createdAt: b.createdAt, wordCount: 0 })
+    }
+    let wordCount = 0
+    for (const w of srcWords) {
+      const nid = idMap.get(w.bookId)
+      if (!nid) continue
+      wordsByBook.get(nid)!.push({ ...w, id: uid(), bookId: nid })
+      wordCount++
+    }
+    for (const b of newBooks) b.wordCount = wordsByBook.get(b.id)!.length
+    await db.setBooks(toId, newBooks)
+    for (const b of newBooks) {
+      await db.setWords(toId, b.id, wordsByBook.get(b.id)!)
+      await repo.saveBook(toId, b)
+    }
+    await repo.saveWords(
+      toId,
+      newBooks.flatMap((b) => wordsByBook.get(b.id)!),
+    )
+    return { books: newBooks.length, words: wordCount }
+  }
+
+  /** 生成并切换到一个全新的空间码，并把当前空间的词本与单词复制过去（原空间数据仍保留） */
+  async function resetSpace(): Promise<{ id: string; books: number; words: number }> {
     let id = generateSpaceId()
     while (id === spaceId.value) id = generateSpaceId()
+    const copied = await copySpaceData(id)
     await switchSpace(id)
-    return id
+    newSpaceId.value = id
+    return { id, ...copied }
   }
 
   /** 网络恢复或手动重试：重放所有空间的离线队列，并重新拉取当前空间数据 */
@@ -504,6 +553,8 @@ export const useVocabStore = defineStore('vocab', () => {
     stats,
     ready,
     loadVersion,
+    loadedSpaceId,
+    newSpaceId,
     activeBook,
     activeStats,
     todayLog,

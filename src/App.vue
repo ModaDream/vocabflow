@@ -1,11 +1,13 @@
 <script setup lang="ts">
 import { Loader2 } from 'lucide-vue-next'
-import { onMounted, ref, watch } from 'vue'
+import { computed, onMounted, ref, watch } from 'vue'
 import DictOnboarding from './components/DictOnboarding.vue'
+import SpaceBackupModal from './components/SpaceBackupModal.vue'
 import SyncBanner from './components/SyncBanner.vue'
 import BookView from './views/BookView.vue'
 import HomeView from './views/HomeView.vue'
 import StudyView from './views/StudyView.vue'
+import { acknowledgeSpaceCode, isSpaceCodeAcknowledged } from './lib/space'
 import { useSyncStore } from './stores/sync'
 import { useUiStore } from './stores/ui'
 import { useVocabStore } from './stores/vocab'
@@ -16,6 +18,24 @@ const ui = useUiStore()
 const sync = useSyncStore()
 
 const showOnboarding = ref(false)
+const ackTick = ref(0)
+
+/** 首次进入某个空间或生成新码且尚未确认保存过空间码时，弹出备份提醒 */
+const showBackupReminder = computed(() => {
+  void ackTick.value
+  const sid = vocab.spaceId
+  if (!vocab.ready || !sid) return false
+  if (vocab.loadedSpaceId !== sid) return false
+  if (showOnboarding.value) return false
+  return !isSpaceCodeAcknowledged(sid)
+})
+
+const backupFresh = computed(() => !!vocab.spaceId && vocab.newSpaceId === vocab.spaceId)
+
+function closeBackupReminder() {
+  if (vocab.spaceId) acknowledgeSpaceCode(vocab.spaceId)
+  ackTick.value++
+}
 
 /** 当前空间没有任何词本且未引导过时，弹出「选择初始词库」；云端读取失败时无法确认是否为空，暂不打扰 */
 function maybeShowOnboarding() {
@@ -57,6 +77,13 @@ onMounted(() => {
   </template>
 
   <DictOnboarding v-if="vocab.ready && showOnboarding" @done="showOnboarding = false" @skip="showOnboarding = false" />
+
+  <SpaceBackupModal
+    v-if="vocab.ready && vocab.spaceId && showBackupReminder"
+    :space-id="vocab.spaceId"
+    :fresh="backupFresh"
+    @close="closeBackupReminder"
+  />
 
   <Transition name="toast">
     <div

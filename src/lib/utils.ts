@@ -49,6 +49,29 @@ export function shuffle<T>(arr: T[]): T[] {
   return a
 }
 
+/** 复制文本到剪贴板；非 HTTPS / 无权限时回退到 execCommand */
+export async function copyText(text: string): Promise<boolean> {
+  try {
+    await navigator.clipboard.writeText(text)
+    return true
+  } catch {
+    const ta = document.createElement('textarea')
+    ta.value = text
+    ta.style.position = 'fixed'
+    ta.style.opacity = '0'
+    document.body.appendChild(ta)
+    ta.select()
+    let ok = false
+    try {
+      ok = document.execCommand('copy')
+    } catch {
+      ok = false
+    }
+    ta.remove()
+    return ok
+  }
+}
+
 export function greeting(now: number = Date.now()): string {
   const h = new Date(now).getHours()
   if (h < 5) return '夜深了'
